@@ -1,0 +1,10 @@
+﻿pandas
+scikit-learn
+numpy
+streamlit
+joblib
+underthesea
+torch
+transformers
+datasets
+evaluate

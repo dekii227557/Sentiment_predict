@@ -1,0 +1,50 @@
+{
+  "Logistic+TFIDF": {
+    "model_name": "Logistic+TFIDF",
+    "type": "sklearn",
+    "path": "models/sentiment_pipeline.joblib",
+    "accuracy": 0.8766434648105181,
+    "precision_macro": 0.8330437843947451,
+    "recall_macro": 0.8542034519290191,
+    "f1_macro": 0.8425754653412177,
+    "confusion_matrix": [
+      [
+        532,
+        126
+      ],
+      [
+        193,
+        1735
+      ]
+    ],
+    "classes": [
+      "0.0",
+      "1.0"
+    ],
+    "classification_report": "              precision    recall  f1-score   support\n\n         0.0       0.73      0.81      0.77       658\n         1.0       0.93      0.90      0.92      1928\n\n    accuracy                           0.88      2586\n   macro avg       0.83      0.85      0.84      2586\nweighted avg       0.88      0.88      0.88      2586\n"
+  },
+  "ComplementNB+TFIDF": {
+    "model_name": "ComplementNB+TFIDF",
+    "type": "sklearn",
+    "path": "models/sentiment_cnb.joblib",
+    "accuracy": 0.8739365815931941,
+    "precision_macro": 0.8620204291858993,
+    "recall_macro": 0.7903208515683133,
+    "f1_macro": 0.8168213008391529,
+    "confusion_matrix": [
+      [
+        408,
+        250
+      ],
+      [
+        76,
+        1852
+      ]
+    ],
+    "classes": [
+      "0.0",
+      "1.0"
+    ],
+    "classification_report": "              precision    recall  f1-score   support\n\n         0.0       0.84      0.62      0.71       658\n         1.0       0.88      0.96      0.92      1928\n\n    accuracy                           0.87      2586\n   macro avg       0.86      0.79      0.82      2586\nweighted avg       0.87      0.87      0.87      2586\n"
+  }
+}
